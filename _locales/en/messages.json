@@ -1,0 +1,22 @@
+{
+  "extName": {
+    "message": "Tab & Group Cookie Isolator",
+    "description": "Extension name shown in Chrome Web Store and toolbar"
+  },
+  "extShortName": {
+    "message": "TabIsolator",
+    "description": "Short name of the extension"
+  },
+  "extDescription": {
+    "message": "Isolate Cookies & localStorage per Chrome Tab or Tab Group for multi-account login, with 1-click session overwrite.",
+    "description": "Extension description"
+  },
+  "cmdNewIsolatedTab": {
+    "message": "Open new isolated tab",
+    "description": "Shortcut command description for creating an isolated tab"
+  },
+  "cmdNewIsolatedGroup": {
+    "message": "Create new isolated tab group",
+    "description": "Shortcut command description for creating an isolated tab group"
+  }
+}

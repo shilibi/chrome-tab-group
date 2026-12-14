@@ -1,0 +1,22 @@
+{
+  "extName": {
+    "message": "标签与标签组 Cookie 隔离",
+    "description": "扩展名称"
+  },
+  "extShortName": {
+    "message": "GroupCookie",
+    "description": "扩展简称"
+  },
+  "extDescription": {
+    "message": "为 Chrome 单标签页与标签组提供独立 Cookie、localStorage 与 sessionStorage 隔离及跨会话一键覆盖；未配置标签默认零侵入使用原生管理器。",
+    "description": "扩展简介"
+  },
+  "cmdNewIsolatedTab": {
+    "message": "新建独立隔离标签页",
+    "description": "新建独立隔离标签页快捷键说明"
+  },
+  "cmdNewIsolatedGroup": {
+    "message": "新建隔离标签组",
+    "description": "新建隔离标签组快捷键说明"
+  }
+}

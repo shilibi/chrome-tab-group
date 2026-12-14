@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="52%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+    <linearGradient id="topGloss" x1="64" y1="16" x2="64" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cardTop" x1="28" y1="30" x2="84" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="cardBottom" x1="44" y1="74" x2="100" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="barGold" x1="26" y1="64" x2="102" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Strictly 96x96 artwork centered inside 128x128 canvas (exact 16px transparent padding on all 4 sides) -->
+  <rect x="16" y="16" width="96" height="96" rx="22" fill="url(#bgGrad)" />
+  <rect x="16" y="16" width="96" height="50" rx="22" fill="url(#topGloss)" />
+  <rect x="17" y="17" width="94" height="94" rx="21" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2" />
+
+  <!-- Top isolated tab / session card (Account A) -->
+  <rect x="28" y="30" width="56" height="24" rx="7" fill="url(#cardTop)" />
+  <circle cx="38" cy="42" r="4.5" fill="#0369A1" />
+  <rect x="47" y="37.5" width="28" height="4" rx="2" fill="#FFFFFF" />
+  <rect x="47" y="44.5" width="18" height="3.2" rx="1.6" fill="#0C4A6E" fill-opacity="0.32" />
+
+  <!-- Bottom isolated tab / session card (Account B) -->
+  <rect x="44" y="74" width="56" height="24" rx="7" fill="url(#cardBottom)" />
+  <circle cx="54" cy="86" r="4.5" fill="#10B981" />
+  <rect x="63" y="81.5" width="28" height="4" rx="2" fill="#334155" />
+  <rect x="63" y="88.5" width="19" height="3.2" rx="1.6" fill="#94A3B8" />
+
+  <!-- Center isolation barrier + padlock emblem -->
+  <rect x="26" y="61.5" width="76" height="5" rx="2.5" fill="url(#barGold)" />
+  <circle cx="64" cy="64" r="11" fill="#1E1B4B" stroke="#FBBF24" stroke-width="2.4" />
+  <!-- Crisp padlock icon -->
+  <path d="M60.5 63.2V60.8C60.5 58.9 62.05 57.4 64 57.4C65.95 57.4 67.5 58.9 67.5 60.8V63.2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  <rect x="58.6" y="63" width="10.8" height="7.6" rx="2.2" fill="#FFFFFF" />
+  <circle cx="64" cy="66.8" r="1.25" fill="#1E1B4B" />
+</svg>
